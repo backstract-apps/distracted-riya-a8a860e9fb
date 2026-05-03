@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: distracted-riya-a8a860e9fb-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: distracted-riya-a8a860e9fb
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
